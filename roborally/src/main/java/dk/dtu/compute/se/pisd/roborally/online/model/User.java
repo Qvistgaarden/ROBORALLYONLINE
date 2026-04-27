@@ -12,6 +12,8 @@ import java.util.List;
         property = "uid")
 public class User {
 
+    private List<Player> players;
+
     private long uid;
 
     private String name;
@@ -33,6 +35,11 @@ public class User {
     public void setName(String name) {
         this.name = name;
     }
+
+    public List<Player> getPlayers() {
+        return players;
+    }
+
 
     @Override
     public String toString() {
